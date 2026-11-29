@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#f0f3f8" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
         <meta
             name="description"
@@ -21,132 +21,187 @@
         <meta property="og:url" content="https://femboypig.ru/" />
         <link rel="canonical" href="https://femboypig.ru/" />
         <link rel="stylesheet" href="style.css" />
-        <link rel="icon" type="image/png" href="favicon.png" />
+        <link rel="icon" type="image/jpeg" href="favicon.png" />
         <title>femboypig's frontpage</title>
     </head>
     <body>
-        <header>
-            <div id="link"><a href="index.html">femboypig's frontpage</a></div>
-            <div><a href="https://github.com/femboypig/frontpage">source code</a></div>
-            <div><a href="NOTICE.txt">notice file</a></div>
-            <div>built at: <time id="built-at">loading…</time></div>
-            <div>
-                revision:
-                <a id="revision-link" href="https://github.com/femboypig/frontpage/commits/main">
-                    <code id="revision">loading…</code>
-                </a>
+        <a class="skip" href="#about">skip to content</a>
+        <header class="masthead">
+            <h1><a href="index.html">femboypig.ru</a></h1>
+            <div class="header-info" id="site-info" aria-labelledby="site-info-title">
+                <h2 class="section-title" id="site-info-title">site info</h2>
+                <div class="section-body">
+                    <div class="site-info">
+                        <a href="https://github.com/femboypig/frontpage">source code</a>
+                        <a href="NOTICE.txt">notice file</a>
+                        <div>built at: <time id="built-at">loading…</time></div>
+                        <div>
+                            revision:
+                            <a id="revision-link" href="https://github.com/femboypig/frontpage/commits/main">
+                                <code id="revision">loading…</code>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </header>
-        <main>
-            <h1>hi!</h1>
-            <p>
-                my name's femboypig, and i go by <code>femboypig</code> online.
-                i'm a Russian queer piglet. my pronouns are
-                <code>he/they/it</code> in English, and <code>он/они/оно</code> in
-                Russian, in order of preference.
-            </p>
-
-            <h2>interests</h2>
-            <p>there are a number of things that i'm interested in:</p>
-            <ul>
-                <li>
-                    software development
-                    <p>
-                        while not being that proficient with most languages, and
-                        honestly not always enjoying it, i do try to be a software
-                        developer every once-in-a-while.
-                    </p>
-                    <p>here are some of my languages, in order of preference:</p>
-                    <ol>
-                        <li>rust</li>
-                        <li>objective-c</li>
-                        <li>swift</li>
-                        <li>java (21+)</li>
-                    </ol>
-                </li>
-            </ul>
-
-            <h2>now</h2>
-            <p>
-                i develop
-                <a href="https://github.com/femboypig/metal" target="_blank"><code>Metal</code></a>,
-                a minimal and fast native iOS music player written in Swift.
-            </p>
-            <p>some forks and ports i maintain:</p>
-            <ul>
-                <li>
-                    <a href="https://github.com/femboypig/Amethyst-iOS-Patched" target="_blank"><code>Amethyst-iOS-Patched</code></a>:
-                    a patched Amethyst iOS Minecraft launcher with iOS 27 support, modern JDKs (21–25), and offline accounts.
-                </li>
-                <li>
-                    <a href="https://github.com/femboypig/ddnet-ios" target="_blank"><code>ddnet-ios</code></a>:
-                    a working iOS port of DDRaceNetwork.
-                </li>
-            </ul>
-
-            <h2>availability</h2>
-            <p>
-                i'm open to chatting and discussing projects in English and
-                Russian.
-            </p>
-            <ul>
-                <li>English: feel free to message me</li>
-                <li>Russian: можете свободно писать мне</li>
-            </ul>
-
-            <h2>contact</h2>
-            <p>
-                on most platforms, <code>femboypig</code> is my tag. you can find me by it
-                on a lot of platforms, including, but not limited to, codeberg, telegram, minecraft and discord.
-            </p>
-            <ul>
-                <li>telegram: <code>@nigmonster</code></li>
-                <li>discord: <code>ifemboypig</code></li>
-                <li>github, codeberg: <code>femboypig</code></li>
-                <li>x: <a href="https://x.com/ifemboypig" target="_blank">@ifemboypig</a></li>
-                <li>mastodon: <a href="https://mastodon.social/@femboypig" target="_blank">mastodon</a></li>
-                <li>modrinth: <a href="https://modrinth.com/user/archiveMommy" target="_blank">archiveMommy</a></li>
-                <li>youtube: <a href="https://www.youtube.com/@femboyPig" target="_blank">femboyPig</a></li>
-            </ul>
-            <p>
-                if contact by e-mail is desired, message me on my primary e-mail address:
-                <a href="mailto:harimassaa@gmail.com"><code>harimassaa@gmail.com</code></a>.
-            </p>
-
-            <h2>public keys</h2>
-            <p>
-                cryptography is very important, especially in these days. here are my public keys.
-            </p>
-            <ul>
-                <li>
-                    openpgp (gpg):
-                    <p>
-                        fingerprint:
-                        <code>3F38 9C26 F93C A3EF C203 89F6 CD55 6AF4 8A58 BF49</code>
-                    </p>
-                    <p><a href="femboypig-openpgp.asc" download>download public key</a></p>
-                </li>
-                <li>
-                    ssh public key:
-                    <p>
-                        fingerprint:
-                        <code>SHA256:xQZa5qEg1kQSy6ElolArCVE2plQRRc0nN2VMkKKQji0</code>
-                    </p>
-                    <pre><code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID9ObVO93nHTjHMigKVX/hpgedKLCv9dI8equs1IJFCp femboyPig</code></pre>
-                </li>
-                <li>
-                    age public key:
-                    <pre><code>age1xvkq2cjh5m3kdzpdu6au0f8q8g2v3dlyfr62lqyl7at5593eudwqvsw5sy</code></pre>
-                </li>
-            </ul>
-
-            <h2>legal</h2>
-            <p>
-                this website's code is licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">gnu affero general public license v3.0 or later</a>.
-                all content is dedicated to the public domain under the <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank">creative commons cc0 1.0 universal</a> license.
-                for details, see the <a href="NOTICE.txt">notice file</a>.
-            </p>
-        </main>
+        <div class="layout">
+            <aside class="sidebar">
+                <section class="page-section" id="directory" aria-labelledby="directory-title">
+                    <h2 class="section-title" id="directory-title">directory</h2>
+                    <div class="section-body">
+                        <nav aria-label="On this page">
+                            <ul class="directory">
+                                <li><a href="#about">about</a></li>
+                                <li><a href="#now">now</a></li>
+                                <li><a href="#interests">interests</a></li>
+                                <li><a href="#availability">availability</a></li>
+                                <li><a href="#contact">contact</a></li>
+                                <li><a href="#public-keys">public keys</a></li>
+                                <li><a href="#legal">legal</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </section>
+            </aside>
+            <main>
+                <section class="page-section" id="about" aria-labelledby="about-title">
+                    <h2 class="section-title" id="about-title">hi!</h2>
+                    <div class="section-body">
+                        <img class="portrait" src="favicon.png" alt="" width="80" height="80" />
+                        <p>
+                            my name's femboypig, and i go by <code>femboypig</code> online.
+                            i'm a Russian queer piglet. my pronouns are
+                            <code>he/they/it</code> in English, and <code>он/они/оно</code> in
+                            Russian, in order of preference.
+                        </p>
+                    </div>
+                </section>
+                <section class="page-section" id="now" aria-labelledby="now-title">
+                    <h2 class="section-title" id="now-title">now</h2>
+                    <div class="section-body">
+                        <div class="featured-project">
+                            <h3><a href="https://github.com/femboypig/metal" target="_blank">Metal</a></h3>
+                            <p>i develop a minimal and fast native iOS music player written in Swift.</p>
+                        </div>
+                        <p>some forks and ports i maintain:</p>
+                        <ul>
+                            <li>
+                                <a href="https://github.com/femboypig/Amethyst-iOS-Patched" target="_blank"><code>Amethyst-iOS-Patched</code></a>:
+                                a patched Amethyst iOS Minecraft launcher with iOS 27 support, modern JDKs (21–25), and offline accounts.
+                            </li>
+                            <li>
+                                <a href="https://github.com/femboypig/ddnet-ios" target="_blank"><code>ddnet-ios</code></a>:
+                                a working iOS port of DDRaceNetwork.
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="page-section" id="interests" aria-labelledby="interests-title">
+                    <h2 class="section-title" id="interests-title">interests</h2>
+                    <div class="section-body">
+                        <p>there are a number of things that i'm interested in:</p>
+                        <ul>
+                            <li>
+                                software development
+                                <p>
+                                    while not being that proficient with most languages, and
+                                    honestly not always enjoying it, i do try to be a software
+                                    developer every once-in-a-while.
+                                </p>
+                                <p>here are some of my languages, in order of preference:</p>
+                                <ol>
+                                    <li>rust</li>
+                                    <li>objective-c</li>
+                                    <li>swift</li>
+                                    <li>java (21+)</li>
+                                </ol>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="page-section" id="availability" aria-labelledby="availability-title">
+                    <h2 class="section-title" id="availability-title">availability</h2>
+                    <div class="section-body">
+                        <p>
+                            i'm open to chatting and discussing projects in English and
+                            Russian.
+                        </p>
+                        <ul>
+                            <li>English: feel free to message me</li>
+                            <li>Russian: можете свободно писать мне</li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="page-section" id="contact" aria-labelledby="contact-title">
+                    <h2 class="section-title" id="contact-title">contact</h2>
+                    <div class="section-body">
+                        <p>
+                            on most platforms, <code>femboypig</code> is my tag. you can find me by it
+                            on a lot of platforms, including, but not limited to, codeberg, telegram, minecraft and discord.
+                        </p>
+                        <ul>
+                            <li>telegram: <code>@nigmonster</code></li>
+                            <li>discord: <code>ifemboypig</code></li>
+                            <li>github, codeberg: <code>femboypig</code></li>
+                            <li>x: <a href="https://x.com/ifemboypig" target="_blank">@ifemboypig</a></li>
+                            <li>mastodon: <a href="https://mastodon.social/@femboypig" target="_blank">mastodon</a></li>
+                            <li>modrinth: <a href="https://modrinth.com/user/archiveMommy" target="_blank">archiveMommy</a></li>
+                            <li>youtube: <a href="https://www.youtube.com/@femboyPig" target="_blank">femboyPig</a></li>
+                        </ul>
+                        <p>
+                            if contact by e-mail is desired, message me on my primary e-mail address:
+                            <a href="mailto:harimassaa@gmail.com"><code>harimassaa@gmail.com</code></a>.
+                        </p>
+                    </div>
+                </section>
+                <section class="page-section" id="public-keys" aria-labelledby="public-keys-title">
+                    <h2 class="section-title" id="public-keys-title">public keys</h2>
+                    <div class="section-body">
+                        <p>
+                            cryptography is very important, especially in these days. here are my public keys.
+                        </p>
+                        <ul>
+                            <li>
+                                openpgp (gpg):
+                                <p>
+                                    fingerprint:
+                                    <code>3F38 9C26 F93C A3EF C203 89F6 CD55 6AF4 8A58 BF49</code>
+                                </p>
+                                <p><a href="femboypig-openpgp.asc" download>download public key</a></p>
+                            </li>
+                            <li>
+                                ssh public key:
+                                <p>
+                                    fingerprint:
+                                    <code>SHA256:xQZa5qEg1kQSy6ElolArCVE2plQRRc0nN2VMkKKQji0</code>
+                                </p>
+                                <pre><code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID9ObVO93nHTjHMigKVX/hpgedKLCv9dI8equs1IJFCp femboyPig</code></pre>
+                            </li>
+                            <li>
+                                age public key:
+                                <pre><code>age1xvkq2cjh5m3kdzpdu6au0f8q8g2v3dlyfr62lqyl7at5593eudwqvsw5sy</code></pre>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="page-section" id="legal" aria-labelledby="legal-title">
+                    <h2 class="section-title" id="legal-title">legal</h2>
+                    <div class="section-body">
+                        <p>
+                            this website's code is licensed under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank">gnu affero general public license v3.0 or later</a>.
+                            all content is dedicated to the public domain under the <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank">creative commons cc0 1.0 universal</a> license.
+                            for details, see the <a href="NOTICE.txt">notice file</a>.
+                        </p>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <footer class="banner-footer">
+            <a href="https://t.me/nigmonster">
+                <img src="telegram-banner.png" alt="Open my Telegram" width="599" height="74" />
+            </a>
+        </footer>
         <script>
             const builtAt = document.getElementById("built-at");
             const revision = document.getElementById("revision");
